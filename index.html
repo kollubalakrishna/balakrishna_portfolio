@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balakrishna Kollu | Senior WordPress Engineer</title>
+    <meta name="description" content="Balakrishna Kollu — Senior WordPress Engineer in Hyderabad, India with 5+ years of experience and 90+ websites across WordPress, Shopify, Frontend, and Core Web solutions.">
+    <link rel="icon" type="image/png" href="assets/fav-icon.png">
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- 3D Spatial Preloader -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader-cube-wrap">
+            <div class="preloader-cube">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="preloader-meta">
+            <div>Initializing 3D Experience <span id="preloaderPercent">0%</span></div>
+            <div class="preloader-bar"><div class="preloader-bar-fill" id="preloaderBarFill"></div></div>
+        </div>
+    </div>
+
+    <!-- Real-Time 3D WebGL Background Canvas -->
+    <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+    <div class="spatial-vignette" aria-hidden="true"></div>
+    <div class="spatial-grid-overlay" aria-hidden="true"></div>
+    <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+    <!-- Scroll Progress Top Bar -->
+    <div class="scroll-progress-top" id="scrollProgressTop" aria-hidden="true"></div>
+
+    <!-- Right-Side 3D Depth Section Rail -->
+    <aside class="depth-rail" aria-label="Section navigation">
+        <button class="depth-dot active" data-target="#home" aria-label="Go to Home">
+            <span class="depth-dot-label">Home</span>
+            <span class="depth-dot-pip"></span>
+        </button>
+        <button class="depth-dot" data-target="#about" aria-label="Go to About">
+            <span class="depth-dot-label">About</span>
+            <span class="depth-dot-pip"></span>
+        </button>
+        <button class="depth-dot" data-target="#experience" aria-label="Go to Experience">
+            <span class="depth-dot-label">Experience</span>
+            <span class="depth-dot-pip"></span>
+        </button>
+        <button class="depth-dot" data-target="#projects" aria-label="Go to Projects">
+            <span class="depth-dot-label">Projects</span>
+            <span class="depth-dot-pip"></span>
+        </button>
+        <button class="depth-dot" data-target="#services" aria-label="Go to Services">
+            <span class="depth-dot-label">Services</span>
+            <span class="depth-dot-pip"></span>
+        </button>
+        <button class="depth-dot" data-target="#skills" aria-label="Go to Skills">
+            <span class="depth-dot-label">Skills</span>
+            <span class="depth-dot-pip"></span>
+        </button>
+        <button class="depth-dot" data-target="#contact" aria-label="Go to Contact">
+            <span class="depth-dot-label">Contact</span>
+            <span class="depth-dot-pip"></span>
+        </button>
+    </aside>
+
+    <!-- HEADER -->
+    <header class="main-header" id="mainHeader">
+        <div class="container">
+            <div class="nav-shell">
+                <a href="#home" class="logo" aria-label="Balakrishna Home">
+                    <img src="assets/logo.png" alt="Balakrishna Logo">
+                    <span class="logo-text">Balakrishna</span>
+                </a>
+
+                <nav class="nav-links" id="navMenu" aria-label="Primary Navigation">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#services">Services</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <button type="button" class="header-voice-btn" id="headerVoiceToggle" aria-label="Toggle Voice Reading">
+                        <i class="fas fa-volume-up"></i>
+                        <span>Voice Guide</span>
+                    </button>
+                    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation" aria-expanded="false">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home" data-voice-title="Introduction" data-voice-text="Hello, I'm Balakrishna Kollu, a Senior WordPress Engineer based in Hyderabad, India. With over 5 years of experience specializing in WordPress engineering, Shopify eCommerce solutions, responsive front-end development, and on-page SEO, I have developed and launched over 90 websites, 5 fully coded custom websites, and more than 10 high-converting landing pages.">
+            <div class="container hero-grid">
+                <div class="hero-content reveal-3d">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span>
+                        <span>Balakrishna Kollu &bull; Hyderabad, India</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Senior <span class="highlight">WordPress</span><br>
+                        Engineer
+                    </h1>
+
+                    <p class="hero-desc">
+                        Senior WordPress Engineer specializing in WordPress architecture, Shopify eCommerce, responsive front-end engineering, and on-page SEO — translating client goals into fast, scalable digital experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Get In Touch</span>
+                        </a>
+                        <button type="button" class="btn btn-blue voice-trigger" data-voice-section="home">
+                            <i class="fas fa-headphones"></i>
+                            <span>Listen Portfolio</span>
+                        </button>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-chip tilt-card" data-tilt-max="10">
+                            <div class="card-glare"></div>
+                            <span class="metric-val">5+</span>
+                            <span class="metric-lbl">Years Exp</span>
+                        </div>
+                        <div class="metric-chip tilt-card" data-tilt-max="10">
+                            <div class="card-glare"></div>
+                            <span class="metric-val">90+</span>
+                            <span class="metric-lbl">Websites</span>
+                        </div>
+                        <div class="metric-chip tilt-card" data-tilt-max="10">
+                            <div class="card-glare"></div>
+                            <span class="metric-val">10+</span>
+                            <span class="metric-lbl">Landing Pages</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-3d">
+                    <div class="hero-3d-frame tilt-card" data-tilt-max="14">
+                        <div class="card-glare"></div>
+                        <img src="assets/balakrishna.webp" alt="Balakrishna Kollu Senior WordPress Engineer">
+
+                        <div class="hero-float-card hero-float-top">
+                            <div class="float-icon"><i class="fab fa-wordpress"></i></div>
+                            <div>
+                                <div class="float-title">WordPress &amp; Shopify</div>
+                                <div class="float-sub">90+ Websites</div>
+                            </div>
+                        </div>
+
+                        <div class="hero-float-card hero-float-bottom">
+                            <div class="float-icon"><i class="fas fa-code"></i></div>
+                            <div>
+                                <div class="float-title">Frontend &amp; On-Page SEO</div>
+                                <div class="float-sub">5+ Years Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-cue" aria-hidden="true">
+                <div class="scroll-mouse"><span></span></div>
+                <span>Scroll to Explore 3D</span>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about" data-voice-title="About Balakrishna" data-voice-text="Discover My Journey: Building Digital Success Stories. Hello! I'm Balakrishna Kollu, a Senior WordPress Engineer with 5+ years of experience specializing in WordPress engineering, responsive front-end development, SEO-friendly websites, and eCommerce solutions. I have developed and launched over 90 websites using custom themes, Divi, Elementor, Astra, and WPBakery, alongside 5 fully coded custom websites and 10+ high-converting landing pages across Education, Real Estate, Healthcare, and Corporate Agencies.">
+            <div class="container about-grid">
+                <div class="about-3d-card tilt-card reveal-3d" data-tilt-max="12">
+                    <div class="card-glare"></div>
+                    <img src="assets/my-profile.png" alt="Balakrishna Kollu Profile">
+                    <div class="exp-orb">
+                        <span class="num">5+</span>
+                        <span class="lbl">Years Exp</span>
+                    </div>
+                </div>
+
+                <div class="about-copy reveal-3d">
+                    <div class="section-header-left">
+                        <div class="section-kicker"><span class="dot"></span> Discover My Journey</div>
+                        <h2 class="section-title">Building <span class="highlight">Digital Success</span> Stories</h2>
+                    </div>
+
+                    <p>
+                        Hello! I'm <strong>Balakrishna Kollu</strong>, a <strong>Senior WordPress Engineer</strong> with <strong>5+ years of experience</strong> specializing in <strong>WordPress engineering</strong>, <strong>responsive front-end development</strong>, <strong>SEO-friendly websites</strong>, and <strong>eCommerce solutions</strong>. I have launched <strong>90+ websites</strong> using custom themes, Divi, Elementor, and page builders across <strong>Education, Real Estate, Healthcare, and Corporate Agencies</strong>.
+                    </p>
+                    <p>
+                        I also bring hands-on <strong>on-page SEO</strong> expertise (meta-tag implementation, Rank Math, Google Search Console, and Google Analytics 4), mobile-responsive engineering, performance optimization, and client-focused updates.
+                    </p>
+
+                    <div class="tag-cloud">
+                        <span class="tag-pill">WordPress &amp; Shopify</span>
+                        <span class="tag-pill">Divi &amp; Elementor</span>
+                        <span class="tag-pill">HTML / CSS / JS / PHP</span>
+                        <span class="tag-pill">On-Page SEO &amp; GA4</span>
+                        <span class="tag-pill">eCommerce Solutions</span>
+                    </div>
+
+                    <div class="hero-buttons" style="margin-bottom: 0;">
+                        <a href="#contact" class="btn btn-primary">Let's Discuss Your Project</a>
+                        <button type="button" class="voice-section-btn voice-trigger" data-voice-section="about">
+                            <i class="fas fa-volume-up"></i>
+                            <span class="mini-eq"><span></span><span></span><span></span></span>
+                            <span>Read About</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAREER EXPERIENCE & EDUCATION SECTION -->
+        <section class="experience" id="experience" data-voice-title="Work Experience and Education" data-voice-text="Work Experience and Education. From March 2025 to Present at Adroit Info Active Services: developing and launching 80 plus WordPress websites, custom-coded HTML, CSS, JavaScript, and PHP sites, and Shopify websites. From July 2024 to February 2025 at Catchline Agency: developed 40 plus WordPress websites, managed hosting and cPanel maintenance, and customized plugins. From February 2023 to July 2024 at Ingenious Advertise: implemented on-page SEO strategies and meta tags, and built sites with Elementor and WP Bakery. From September 2021 to January 2023 at Pinite Info Solution Private Limited: coded responsive HTML, CSS, JavaScript, and Bootstrap websites and collaborated with clients. Education from Adhikavi Nannayya University: MBA in Finance and Marketing from August 2017 to April 2019, and B.Com in Computer Applications from June 2014 to March 2017.">
+            <div class="container">
+                <div class="section-header reveal-3d">
+                    <div class="section-kicker"><span class="dot"></span> Career Trajectory</div>
+                    <h2 class="section-title">Work <span class="highlight">Experience</span> &amp; Education</h2>
+                    <p class="section-lead">Five years of agency and enterprise delivery across WordPress, Shopify, custom PHP/Frontend builds, and technical SEO.</p>
+                    <div class="section-actions-inline">
+                        <button type="button" class="voice-section-btn voice-trigger" data-voice-section="experience">
+                            <i class="fas fa-volume-up"></i>
+                            <span class="mini-eq"><span></span><span></span><span></span></span>
+                            <span>Read Experience</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="experience-timeline">
+                    <!-- Role 1 -->
+                    <article class="exp-card tilt-card reveal-3d" data-tilt-max="7">
+                        <div class="card-glare"></div>
+                        <div class="exp-card-top">
+                            <div>
+                                <h3 class="exp-company">Adroit Info Active Services</h3>
+                                <span class="exp-role-tag">Senior WordPress Engineer &bull; WordPress, Custom Code &amp; Shopify</span>
+                            </div>
+                            <span class="exp-date-pill">Mar 2025 &ndash; Present</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Develop and launch 80+ WordPress websites with a focus on responsive design, user-friendly interfaces, and seamless performance.</li>
+                            <li>Build custom-coded websites using HTML, CSS, JavaScript, and PHP, delivering dynamic, high-quality web solutions tailored to client needs.</li>
+                            <li>Work with Shopify websites to support client eCommerce and storefront needs.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Role 2 -->
+                    <article class="exp-card tilt-card reveal-3d" data-tilt-max="7">
+                        <div class="card-glare"></div>
+                        <div class="exp-card-top">
+                            <div>
+                                <h3 class="exp-company">Catchline Agency</h3>
+                                <span class="exp-role-tag">WordPress Developer &amp; Hosting Specialist</span>
+                            </div>
+                            <span class="exp-date-pill">Jul 2024 &ndash; Feb 2025</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Successfully developed 40+ WordPress websites with a focus on responsive, user-friendly designs.</li>
+                            <li>Managed website hosting environments and performed cPanel maintenance to ensure high performance and security.</li>
+                            <li>Developed and customized plugins to enhance website functionality and meet specific client requirements.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Role 3 -->
+                    <article class="exp-card tilt-card reveal-3d" data-tilt-max="7">
+                        <div class="card-glare"></div>
+                        <div class="exp-card-top">
+                            <div>
+                                <h3 class="exp-company">Ingenious Advertise</h3>
+                                <span class="exp-role-tag">WordPress Engineer &amp; On-Page SEO Specialist</span>
+                            </div>
+                            <span class="exp-date-pill">Feb 2023 &ndash; Jul 2024</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Implemented effective SEO strategies, including the integration of meta tags, to improve search engine rankings and visibility.</li>
+                            <li>Proficient in utilizing Elementor and WPBakery tools to create visually appealing and functional websites.</li>
+                        </ul>
+                    </article>
+
+                    <!-- Role 4 -->
+                    <article class="exp-card tilt-card reveal-3d" data-tilt-max="7">
+                        <div class="card-glare"></div>
+                        <div class="exp-card-top">
+                            <div>
+                                <h3 class="exp-company">Pinite Info Solution Pvt Ltd</h3>
+                                <span class="exp-role-tag">Frontend Web Developer</span>
+                            </div>
+                            <span class="exp-date-pill">Sep 2021 &ndash; Jan 2023</span>
+                        </div>
+                        <ul class="exp-points">
+                            <li>Coded responsive websites using HTML, CSS, JavaScript, and Bootstrap, ensuring cross-browser compatibility and mobile responsiveness.</li>
+                            <li>Communicated effectively with clients to understand their needs, provide progress updates, and deliver technical support.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <h3 class="education-block-title reveal-3d">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Academic Education</span>
+                </h3>
+
+                <div class="education-grid">
+                    <article class="edu-card tilt-card reveal-3d" data-tilt-max="7">
+                        <div class="card-glare"></div>
+                        <div>
+                            <h4 class="edu-degree">Master of Business Administration (MBA)</h4>
+                            <div class="edu-spec">Finance and Marketing</div>
+                            <div class="edu-uni">Adhikavi Nannayya University</div>
+                        </div>
+                        <span class="exp-date-pill">Aug 2017 &ndash; Apr 2019</span>
+                    </article>
+
+                    <article class="edu-card tilt-card reveal-3d" data-tilt-max="7">
+                        <div class="card-glare"></div>
+                        <div>
+                            <h4 class="edu-degree">B.Com (Computers)</h4>
+                            <div class="edu-spec">Computer Applications</div>
+                            <div class="edu-uni">Adhikavi Nannayya University</div>
+                        </div>
+                        <span class="exp-date-pill">Jun 2014 &ndash; Mar 2017</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION (360° 3D SCROLL ORBITAL SHOWCASE) -->
+        <section class="projects" id="projects" data-voice-title="360 Degree Creative Projects" data-voice-text="Explore My 360 Degree Project Showcase featuring top live websites from over 90 shipped builds: EIPL Group luxury real estate, SAICO Insurance enterprise portal, Best CMA College ACC Hyderabad, London Gastro Care specialist healthcare, Aditya Jewels luxury B2B and B2C eCommerce, Krishna Dental Hospitals, Kiran International School, Diva Fitness Club, Right Turn Overseas, and Lansum Real Estate landing page.">
+            <div class="container">
+                <div class="section-header reveal-3d">
+                    <div class="section-kicker"><span class="dot"></span> 360&deg; Orbital Showcase</div>
+                    <h2 class="section-title">Explore My <span class="highlight">360&deg; Creative</span> Projects</h2>
+                    <p class="section-lead">Scroll smoothly to rotate through 360 degrees of flagship builds across Real Estate, Healthcare, Education, Enterprise, and eCommerce.</p>
+                    <div class="section-actions-inline">
+                        <button type="button" class="voice-section-btn voice-trigger" data-voice-section="projects">
+                            <i class="fas fa-volume-up"></i>
+                            <span class="mini-eq"><span></span><span></span><span></span></span>
+                            <span>Read Projects</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="project-stats-strip reveal-3d">
+                    <div class="pstat-card">
+                        <span class="pstat-val">90+</span>
+                        <span class="pstat-lbl">WordPress &amp; Shopify Websites</span>
+                    </div>
+                    <div class="pstat-card">
+                        <span class="pstat-val">5</span>
+                        <span class="pstat-lbl">Fully Coded HTML / CSS / JS Sites</span>
+                    </div>
+                    <div class="pstat-card">
+                        <span class="pstat-val">10+</span>
+                        <span class="pstat-lbl">High-Converting Landing Pages</span>
+                    </div>
+                    <div class="pstat-card">
+                        <span class="pstat-val">40+</span>
+                        <span class="pstat-lbl">Verified Live Links in Archive</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 360-Degree Scroll-Driven Sticky Stage -->
+            <div class="projects-360-track" id="projects360Track">
+                <div class="projects-360-sticky">
+                    <div class="container">
+                        <!-- Top Telemetry HUD -->
+                        <div class="orbit-hud-top">
+                            <div class="orbit-telemetry">
+                                <div class="orbit-degree-badge">
+                                    <i class="fas fa-compass"></i>
+                                    <span>ORBIT <strong id="orbitDegreeValue">000&deg;</strong> / 360&deg;</span>
+                                </div>
+                                <div class="orbit-active-meta">
+                                    <span id="orbitActiveCat" class="project-badge" style="position:static;">Real Estate</span>
+                                    <strong id="orbitActiveTitle">EIPL Group</strong>
+                                </div>
+                            </div>
+
+                            <div class="orbit-nav-controls">
+                                <span class="orbit-drag-hint">Scroll or Drag 360&deg;</span>
+                                <button type="button" class="orbit-step-btn" id="orbitPrevBtn" aria-label="Rotate to previous project">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button type="button" class="orbit-step-btn" id="orbitNextBtn" aria-label="Rotate to next project">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 3D Perspective 360° Ring -->
+                        <div class="carousel-360-stage" id="carousel360Stage">
+                            <div class="carousel-360-halo" aria-hidden="true"></div>
+                            <div class="carousel-360-ring" id="carousel360Ring">
+                                <!-- 01: EIPL Group -->
+                                <article class="orbit-card" data-title="EIPL Group" data-category="Real Estate">
+                                    <div class="project-media">
+                                        <span class="project-badge">01 &bull; Real Estate</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="EIPL Group. Luxury villas and premium residential communities showcase website built for EIPL Group." aria-label="Listen to EIPL Group">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-eipl.jpg" alt="EIPL Group Real Estate">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>EIPL Group</h3>
+                                        <p>Luxury villas &amp; residential real estate showcase built with crisp modern architecture.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">eiplgroup.com</span>
+                                            <a href="https://www.eiplgroup.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 02: SAICO Insurance -->
+                                <article class="orbit-card" data-title="SAICO Insurance" data-category="Enterprise">
+                                    <div class="project-media">
+                                        <span class="project-badge">02 &bull; Enterprise</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="SAICO Insurance. Handled and built a Dubai and Saudi enterprise insurance company website in WordPress." aria-label="Listen to SAICO Insurance">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-three.webp" alt="SAICO Insurance">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>SAICO Insurance</h3>
+                                        <p>Handled and built a Dubai insurance company website in WordPress with enterprise polish.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">saico.com.sa</span>
+                                            <a href="https://www.saico.com.sa/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 03: Best CMA College (ACC) -->
+                                <article class="orbit-card" data-title="Best CMA College" data-category="Education">
+                                    <div class="project-media">
+                                        <span class="project-badge">03 &bull; Education</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="Best CMA College. A modern, easily manageable commerce and CMA college website built with WordPress and Elementor." aria-label="Listen to Best CMA College">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-two.webp" alt="Best CMA College">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>Best CMA College (ACC)</h3>
+                                        <p>Modern, easily manageable commerce college platform built with WordPress &amp; Elementor.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">acc.edu.in</span>
+                                            <a href="https://www.acc.edu.in/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 04: London Gastro Care -->
+                                <article class="orbit-card" data-title="London Gastro Care" data-category="Healthcare">
+                                    <div class="project-media">
+                                        <span class="project-badge">04 &bull; Healthcare</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="London Gastro Care. Specialist gastroenterology and weight-loss healthcare portal designed for patient trust and conversions." aria-label="Listen to London Gastro Care">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-gastro.jpg" alt="London Gastro Care">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>London Gastro Care</h3>
+                                        <p>Specialist gastroenterology medical portal engineered for clarity and appointment bookings.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">londongastrocare.com</span>
+                                            <a href="https://londongastrocare.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 05: Aditya Jewels -->
+                                <article class="orbit-card" data-title="Aditya Jewels" data-category="eCommerce">
+                                    <div class="project-media">
+                                        <span class="project-badge">05 &bull; eCommerce</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="Aditya Jewels. Premium B2B wholesale and luxury B2C jewellery showcase website." aria-label="Listen to Aditya Jewels">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-jewels.webp" alt="Aditya Jewels">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>Aditya Jewels</h3>
+                                        <p>Premium B2B wholesale &amp; luxury B2C jewellery collections with refined catalog presentation.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">adityajewels.com</span>
+                                            <a href="https://adityajewels.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 06: Krishna Dental Hospitals -->
+                                <article class="orbit-card" data-title="Krishna Dental Hospitals" data-category="Healthcare">
+                                    <div class="project-media">
+                                        <span class="project-badge">06 &bull; Healthcare</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="Krishna Dental Hospitals. Multi-specialty dental hospital website in Hyderabad built with responsive design and SEO." aria-label="Listen to Krishna Dental Hospitals">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-dental.jpg" alt="Krishna Dental Hospitals">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>Krishna Dental Hospitals</h3>
+                                        <p>Multi-specialty dental hospital platform in Hyderabad with treatment &amp; booking flows.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">krishnadentalhospitals.com</span>
+                                            <a href="https://www.krishnadentalhospitals.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 07: Kiran International School -->
+                                <article class="orbit-card" data-title="Kiran International School" data-category="Education">
+                                    <div class="project-media">
+                                        <span class="project-badge">07 &bull; Education</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="Kiran International School. K-12 international school website in Hyderabad featuring admissions and campus showcase." aria-label="Listen to Kiran International School">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-school.png" alt="Kiran International School">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>Kiran International School</h3>
+                                        <p>Vibrant international school portal tailored for admissions, academics &amp; parent trust.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">kiraninternationalschool.com</span>
+                                            <a href="https://kiraninternationalschool.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 08: Women Fitness Club -->
+                                <article class="orbit-card" data-title="Diva Fitness Club" data-category="Fitness">
+                                    <div class="project-media">
+                                        <span class="project-badge">08 &bull; Fitness</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="Diva Fitness Club. Women's Fitness Club website built in WordPress, completed in 1 week." aria-label="Listen to Diva Fitness Club">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-one.webp" alt="Diva Fitness Club">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>Diva Fitness Club</h3>
+                                        <p>Women&rsquo;s Health &amp; Strength website built in WordPress and delivered in 1 week.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">divafitnessclub.in</span>
+                                            <a href="https://divafitnessclub.in/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 09: Career Overseas -->
+                                <article class="orbit-card" data-title="Right Turn Overseas" data-category="Consulting">
+                                    <div class="project-media">
+                                        <span class="project-badge">09 &bull; Consulting</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="Right Turn Overseas. Career Overseas website built in WordPress with a clean, professional design." aria-label="Listen to Right Turn Overseas">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/project-four.webp" alt="Right Turn Overseas">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>Right Turn Overseas</h3>
+                                        <p>Global education &amp; career consultancy website built in WordPress with clean UX.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">rightturnoverseas.com</span>
+                                            <a href="https://rightturnoverseas.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <!-- 10: Lansum Real Estate -->
+                                <article class="orbit-card" data-title="Lansum Real Estate" data-category="Landing Page">
+                                    <div class="project-media">
+                                        <span class="project-badge">10 &bull; Landing Page</span>
+                                        <button type="button" class="project-listen-mini voice-card-btn" data-voice-card="Lansum Real Estate. High-converting Real Estate landing page created using WordPress." aria-label="Listen to Lansum Real Estate">
+                                            <i class="fas fa-volume-up"></i>
+                                        </button>
+                                        <img src="assets/landing-page-project.webp" alt="Lansum Real Estate Landing Page">
+                                    </div>
+                                    <div class="project-body">
+                                        <h3>Lansum Real Estate</h3>
+                                        <p>High-converting luxury Real Estate landing page crafted for lead generation.</p>
+                                        <div class="project-footer">
+                                            <span class="project-domain">lansum.co.in</span>
+                                            <a href="https://lansum.co.in/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                <span>Visit Live</span>
+                                                <i class="fas fa-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Radar Dots & Full 40+ Archive CTA -->
+                        <div class="orbit-hud-bottom">
+                            <div class="orbit-dots" id="orbitDots" aria-label="Select project in 360 orbit"></div>
+                            <div class="projects-cta">
+                                <button type="button" id="openProjectsPopupBtn" class="btn btn-outline">
+                                    <span>View All 40+ Websites</span>
+                                    <i class="fas fa-layer-group"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services" id="services" data-voice-title="Web Development Services" data-voice-text="My Services: Professional Web Development Solutions. I offer WordPress and Shopify Development with custom themes, Divi, Elementor, Astra, WPBakery, plugins, and eCommerce setup; Frontend Development with HTML, CSS, JavaScript, and Bootstrap; Landing Page Design for high conversion; PHP Website Development with custom backend logic; On-Page SEO and Performance Optimization with Rank Math, Google Search Console, and Google Analytics 4; plus Freelance, Contract, and Remote Full-Time collaborations.">
+            <div class="container">
+                <div class="section-header reveal-3d">
+                    <div class="section-kicker"><span class="dot"></span> My Services</div>
+                    <h2 class="section-title">Professional <span class="highlight">Web Development</span> Solutions</h2>
+                    <p class="section-lead">End-to-end engineering from bespoke WordPress &amp; Shopify architectures to custom PHP/Frontend builds and On-Page SEO.</p>
+                    <div class="section-actions-inline">
+                        <button type="button" class="voice-section-btn voice-trigger" data-voice-section="services">
+                            <i class="fas fa-volume-up"></i>
+                            <span class="mini-eq"><span></span><span></span><span></span></span>
+                            <span>Read Services</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card tilt-card reveal-3d" data-tilt-max="11">
+                        <div class="card-glare"></div>
+                        <div class="service-icon-box"><i class="ri-wordpress-fill"></i></div>
+                        <h3>WordPress &amp; Shopify</h3>
+                        <p>Custom themes, Divi, Elementor, Astra, WPBakery, Shopify stores, plugins &amp; PSD to WordPress.</p>
+                    </div>
+
+                    <div class="service-card tilt-card reveal-3d" data-tilt-max="11">
+                        <div class="card-glare"></div>
+                        <div class="service-icon-box"><i class="ri-layout-4-fill"></i></div>
+                        <h3>Frontend Development</h3>
+                        <p>Modern UI/UX, clean mobile-responsive layouts using HTML5, CSS3, JavaScript &amp; Bootstrap.</p>
+                    </div>
+
+                    <div class="service-card tilt-card reveal-3d" data-tilt-max="11">
+                        <div class="card-glare"></div>
+                        <div class="service-icon-box"><i class="ri-pages-fill"></i></div>
+                        <h3>Landing Page Design</h3>
+                        <p>High-converting landing pages for businesses, ads, lead generation &amp; portfolios.</p>
+                    </div>
+
+                    <div class="service-card tilt-card reveal-3d" data-tilt-max="11">
+                        <div class="card-glare"></div>
+                        <div class="service-icon-box"><i class="ri-code-s-slash-fill"></i></div>
+                        <h3>PHP &amp; Custom Websites</h3>
+                        <p>Dynamic PHP websites, forms, cPanel hosting management, custom backend logic &amp; complete solutions.</p>
+                    </div>
+
+                    <div class="service-card tilt-card reveal-3d" data-tilt-max="11">
+                        <div class="card-glare"></div>
+                        <div class="service-icon-box"><i class="ri-line-chart-fill"></i></div>
+                        <h3>On-Page SEO &amp; Speed</h3>
+                        <p>Meta-tag implementation, Rank Math, Google Search Console, GA4 &amp; image optimization.</p>
+                    </div>
+
+                    <div class="service-card tilt-card reveal-3d" data-tilt-max="11">
+                        <div class="card-glare"></div>
+                        <div class="service-icon-box"><i class="ri-global-fill"></i></div>
+                        <h3>Freelance &amp; Remote Roles</h3>
+                        <p>Available for freelance, contract work, remote roles, abroad full-time positions &amp; long-term collaborations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills" id="skills" data-voice-title="Technical Skills" data-voice-text="What I Do: Technical Skills. WordPress and eCommerce: WordPress Development, Shopify, Divi and Astra, Elementor and WPBakery, WooCommerce Setup, PSD to WordPress, Plugin Customization, and Payment Gateway. Frontend and Custom Code: Frontend Development, CSS and CSS3, JavaScript ES6+, Bootstrap and Tailwind, PHP Development, Coding Websites, Responsive Web Design, and Figma to HTML. SEO, Hosting and Design Tools: On-Page SEO, Rank Math, Google Search Console, Google Analytics 4, Image Optimization, Domain and cPanel Hosting, Canva and Photoshop, and Security Hardening.">
+            <div class="container">
+                <div class="section-header reveal-3d">
+                    <div class="section-kicker"><span class="dot"></span> What I Do</div>
+                    <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
+                    <p class="section-lead">A battle-tested stack spanning WordPress &amp; Shopify mastery, custom Frontend/PHP engineering, and On-Page SEO analytics.</p>
+                    <div class="section-actions-inline">
+                        <button type="button" class="voice-section-btn voice-trigger" data-voice-section="skills">
+                            <i class="fas fa-volume-up"></i>
+                            <span class="mini-eq"><span></span><span></span><span></span></span>
+                            <span>Read Skills</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-box tilt-card reveal-3d" data-tilt-max="8">
+                        <div class="card-glare"></div>
+                        <div class="skill-box-header">
+                            <div class="skill-box-icon"><i class="fab fa-wordpress-simple"></i></div>
+                            <h3>WordPress &amp; eCommerce</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>WordPress Development</li>
+                            <li>Shopify Stores</li>
+                            <li>Divi &amp; Astra</li>
+                            <li>Elementor &amp; WPBakery</li>
+                            <li>E-Commerce / WooCommerce</li>
+                            <li>PSD to WordPress</li>
+                            <li>Plugin Customization</li>
+                            <li>Custom Theme Creation</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box tilt-card reveal-3d" data-tilt-max="8">
+                        <div class="card-glare"></div>
+                        <div class="skill-box-header">
+                            <div class="skill-box-icon"><i class="fas fa-laptop-code"></i></div>
+                            <h3>Frontend &amp; Custom Code</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>Frontend Development</li>
+                            <li>HTML5 / CSS &amp; CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Bootstrap / Tailwind</li>
+                            <li>PHP Development</li>
+                            <li>Coding Websites</li>
+                            <li>Responsive Web Design</li>
+                            <li>Figma to HTML / React</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box tilt-card reveal-3d" data-tilt-max="8">
+                        <div class="card-glare"></div>
+                        <div class="skill-box-header">
+                            <div class="skill-box-icon"><i class="fas fa-server"></i></div>
+                            <h3>SEO, Hosting &amp; Design</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>On-Page SEO &amp; Meta Tags</li>
+                            <li>Rank Math SEO</li>
+                            <li>Google Search Console</li>
+                            <li>Google Analytics 4</li>
+                            <li>Image &amp; Speed Optimization</li>
+                            <li>Domain &amp; cPanel Hosting</li>
+                            <li>Canva &amp; Photoshop</li>
+                            <li>Security &amp; Migrations</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT & TESTIMONIALS SECTION -->
+        <section class="contact" id="contact" data-voice-title="Testimonials and Contact" data-voice-text="Client Testimonials and Contact. Amit Verma from Mumbai, India says: Bala delivered exceptional quality work for my business website. He upgraded performance, fixed issues, improved UI, and completed everything before the deadline. Neha Reddy from Hyderabad, India says: I hired Bala for a full WordPress redesign. The final output was modern, fast-loading, and beautifully structured. Highly recommended! You can reach Balakrishna at kollubalakrishna914@gmail.com or +91 79898 14939.">
+            <div class="container contact-grid">
+                <div class="contact-panel reveal-3d">
+                    <div class="panel-header">
+                        <div>
+                            <div class="section-kicker"><span class="dot"></span> Get In Touch</div>
+                            <h2>Contact <span class="highlight">Me</span></h2>
+                        </div>
+                        <button type="button" class="voice-section-btn voice-trigger" data-voice-section="contact">
+                            <i class="fas fa-volume-up"></i>
+                            <span class="mini-eq"><span></span><span></span><span></span></span>
+                            <span>Read Contact</span>
+                        </button>
+                    </div>
+
+                    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="19213ec3-5484-4e15-8860-b33c4ad5a8e2">
+                        <input type="hidden" name="_captcha" value="false">
+
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Your Name</label>
+                            <input id="contactName" type="text" name="name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactEmail">Email Address</label>
+                            <input id="contactEmail" type="email" name="email" class="form-input" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactPhone">Phone Number</label>
+                            <input id="contactPhone" type="text" name="phone" class="form-input" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactMsg">Your Message</label>
+                            <textarea id="contactMsg" name="message" class="form-input" placeholder="Your Message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="testimonials-stack reveal-3d">
+                    <div class="panel-header" style="margin-bottom: 6px;">
+                        <div>
+                            <div class="section-kicker"><span class="dot"></span> Feedback</div>
+                            <h2>Client <span class="highlight">Testimonials</span></h2>
+                        </div>
+                    </div>
+
+                    <article class="testimonial-card tilt-card" data-tilt-max="8">
+                        <div class="card-glare"></div>
+                        <div class="testimonial-quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"Bala delivered exceptional quality work for my business website. He upgraded performance, fixed issues, improved UI, and completed everything before the deadline."</p>
+                        <div class="testimonial-author">
+                            <div>
+                                <h4>Amit Verma</h4>
+                                <span>Mumbai, India</span>
+                            </div>
+                            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card tilt-card" data-tilt-max="8">
+                        <div class="card-glare"></div>
+                        <div class="testimonial-quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"I hired Bala for a full WordPress redesign. The final output was modern, fast-loading, and beautifully structured. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div>
+                                <h4>Neha Reddy</h4>
+                                <span>Hyderabad, India</span>
+                            </div>
+                            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- POPUP MODAL (40+ WEBSITES DIRECTORY & INQUIRY) -->
+    <div id="projectPopup" class="popup-overlay" role="dialog" aria-modal="true" aria-labelledby="popupHeading">
+        <div class="popup-box" data-lenis-prevent>
+            <button type="button" class="close-popup" id="closeProjectsPopupBtn" aria-label="Close modal">&times;</button>
+            <h2 id="popupHeading">Live <span class="highlight">Websites Archive</span></h2>
+            <p class="popup-sub">Browse all 40 live client websites from the portfolio drive or submit your details to open the master spreadsheet.</p>
+
+            <div class="popup-tabs">
+                <button type="button" class="popup-tab-btn active" data-tab="tabDirectory">40 Live Websites</button>
+                <button type="button" class="popup-tab-btn" data-tab="tabInquiry">Request / Open Sheet</button>
+            </div>
+
+            <div id="tabDirectory" class="popup-tab-panel active">
+                <div class="directory-search">
+                    <input id="directorySearchInput" type="search" class="form-input" placeholder="Search by website name, domain, or industry (e.g., Real Estate, Healthcare, Education)...">
+                </div>
+                <div class="directory-grid" id="directoryGrid"></div>
+            </div>
+
+            <div id="tabInquiry" class="popup-tab-panel">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="19213ec3-5484-4e15-8860-b33c4ad5a8e2">
+                    <input type="hidden" name="redirect" value="https://docs.google.com/spreadsheets/d/1ZN1BCmKXr2Du-ldBk0S3pwzoZgVpCFID2BkkYpRQcks/edit?usp=sharing">
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <div class="form-group">
+                        <label class="form-label" for="popupName">Name</label>
+                        <input id="popupName" type="text" name="name" class="form-input" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="popupCountry">Select Country</label>
+                        <select id="popupCountry" name="country" class="form-input" required>
+                            <option value="">Select Country</option>
+                            <option>India</option>
+                            <option>United States</option>
+                            <option>United Kingdom</option>
+                            <option>United Arab Emirates</option>
+                            <option>Saudi Arabia</option>
+                            <option>Canada</option>
+                            <option>Australia</option>
+                            <option>Singapore</option>
+                            <option>Germany</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="popupPhone">Phone Number</label>
+                        <div class="phone-wrapper">
+                            <select name="country_code" class="country-code form-input" aria-label="Country code">
+                                <option value="+91">+91</option>
+                                <option value="+1">+1</option>
+                                <option value="+44">+44</option>
+                                <option value="+971">+971</option>
+                                <option value="+966">+966</option>
+                                <option value="+61">+61</option>
+                                <option value="+65">+65</option>
+                                <option value="+49">+49</option>
+                            </select>
+                            <input id="popupPhone" type="text" name="phone" class="form-input" placeholder="Phone Number" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit &amp; Open Sheet</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- VOICE READER DOCK -->
+    <div class="voice-dock" id="voiceDock" role="region" aria-label="Portfolio Voice Reader">
+        <button type="button" class="voice-dock-mini" id="voiceExpandBtn" aria-label="Open Voice Reader Controls">
+            <i class="fas fa-headphones"></i>
+            <span>Voice Reader</span>
+        </button>
+
+        <div class="voice-dock-expanded">
+            <div class="voice-dock-top">
+                <div class="voice-status-group">
+                    <div class="voice-orb" aria-hidden="true">
+                        <i class="fas fa-waveform-lines" style="display:none;"></i>
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <div class="voice-now">
+                        <span class="voice-now-label" id="voiceStateLabel">Voice Reader Ready</span>
+                        <div class="voice-now-text" id="voiceSectionTitle">Full Portfolio Narration</div>
+                    </div>
+                </div>
+
+                <div class="voice-controls">
+                    <button type="button" class="vc-btn" id="voicePrevBtn" title="Previous Section" aria-label="Previous Section">
+                        <i class="fas fa-step-backward"></i>
+                    </button>
+                    <button type="button" class="vc-btn vc-btn-primary" id="voicePlayPauseBtn" aria-label="Play or Pause Narration">
+                        <i class="fas fa-play"></i>
+                        <span>Read All</span>
+                    </button>
+                    <button type="button" class="vc-btn" id="voiceNextBtn" title="Next Section" aria-label="Next Section">
+                        <i class="fas fa-step-forward"></i>
+                    </button>
+                    <button type="button" class="vc-btn" id="voiceStopBtn" title="Stop Narration" aria-label="Stop Narration">
+                        <i class="fas fa-stop"></i>
+                    </button>
+
+                    <select class="vc-select" id="voiceSelect" aria-label="Select Narrator Voice">
+                        <option value="">Default Voice</option>
+                    </select>
+
+                    <button type="button" class="vc-btn" id="voiceSpeedBtn" title="Change Speech Speed" aria-label="Change Speech Speed" style="width:auto;padding:0 11px;border-radius:999px;font-size:0.75rem;font-weight:700;">1.0x</button>
+
+                    <button type="button" class="vc-btn" id="voiceCollapseBtn" title="Minimize Voice Dock" aria-label="Minimize Voice Dock">
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="voice-caption-bar" id="voiceCaptionBar">Ready to narrate Balakrishna's portfolio...</div>
+        </div>
+    </div>
+
+    <!-- FLOATING CONTACT BUTTONS -->
+    <div class="floating-btns">
+        <a href="tel:+917989814939" class="float-btn" aria-label="Call Balakrishna" title="Call +91 79898 14939">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <a href="https://wa.me/917989814939" class="float-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Balakrishna" title="Message on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#home" class="logo">
+                        <img src="assets/logo.png" alt="Balakrishna Logo">
+                        <span class="logo-text">Balakrishna</span>
+                    </a>
+                    <p>Senior WordPress Engineer specializing in building fast, scalable, and user-friendly digital experiences.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.linkedin.com/in/bala-krishna-a15b01225/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.instagram.com/krishnawebdeveloper/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services">WordPress Engineering</a></li>
+                        <li><a href="#services">Frontend Development</a></li>
+                        <li><a href="#services">Landing Page</a></li>
+                        <li><a href="#services">SEO Optimization</a></li>
+                        <li><a href="#services">Maintenance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><p><i class="fas fa-map-marker-alt"></i> Hyderabad, India</p></li>
+                        <li><a href="mailto:kollubalakrishna914@gmail.com"><i class="fas fa-envelope"></i> kollubalakrishna914@gmail.com</a></li>
+                        <li><a href="tel:+917989814939"><i class="fas fa-phone"></i> +91 79898 14939</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Balakrishna Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 3D & Smooth Scroll Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.0.45/dist/lenis.min.js"></script>
+
+    <!-- Portfolio Scripts -->
+    <script src="js/scene3d.js"></script>
+    <script src="js/projects360.js"></script>
+    <script src="js/voice.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
